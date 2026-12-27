@@ -12,7 +12,6 @@
 
 <p align="center">
   <a href="https://www.instagram.com/csofindia_jcmcsiit/">Chapter Instagram</a> ·
-  <a href="#run-locally">Run locally</a> ·
   <a href="#update-chapter-content">Update content</a> ·
   <a href="#contribute">Contribute</a>
 </p>
@@ -28,18 +27,9 @@ The homepage turns a photograph of the John Cox entrance into a blue campus post
 - **Gallery** opens photos in a keyboard-accessible viewer. Use the arrow keys to browse and Escape to close.
 - **Membership** directs students to Instagram until the committee adds a registration form.
 
-## Run locally
+## Technology
 
-Download and extract the [source ZIP](https://github.com/jitcomputersociety/website-/archive/refs/heads/main.zip), or clone the repository.
-
-```sh
-git clone https://github.com/jitcomputersociety/website-.git csi-jcmcsiit
-cd csi-jcmcsiit
-```
-
-Open **`index.html`** in a browser. All eight pages work offline. External links need an internet connection.
-
-The site uses HTML, CSS and vanilla JavaScript. GSAP and ScrollTrigger are bundled in [`js/`](js/) for the clouds. There’s no installation, build step or development server. The animation respects the device’s reduced-motion setting.
+The site uses HTML, CSS and vanilla JavaScript. GSAP and ScrollTrigger animate the clouds and respect reduced-motion preferences.
 
 ## Update chapter content
 
@@ -58,7 +48,7 @@ Start with [`js/data.js`](js/data.js). Each row below names a property of the `c
 
 1. Save the approved poster in `assets/events/`. Create the folder if needed.
 2. Add an object to the existing `events` array. Replace the placeholders below with verified details before committing.
-3. Open `index.html` and `events.html`. Check the date, poster and registration link.
+3. Review the homepage and Events page. Check the date, poster and registration link.
 
 ```js
 {
@@ -85,8 +75,6 @@ Use the **event date**, even if the announcement went out earlier. The site sort
 **Submitting a student project?** Send the committee a title, a short description, contributor names, a public demo or repository link, and a screenshot you have permission to share.
 
 **Changing the website?** Create a branch from `main`, make your edits and open a pull request. Include desktop and phone screenshots for layout changes. Check the mobile menu, keyboard navigation, links and any updated content before requesting review.
-
-For static hosting, publish the repository root with `index.html`, the other seven HTML pages and the `assets/`, `css/` and `js/` folders together.
 
 ---
 
