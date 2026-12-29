@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s),hero=$('.hero'),dialog=$('dialog'),motion=m
 $('#logo').src=$('#seal').src=data.logo;$('#crest').src=data.crest
 hero.style.setProperty('--img','url('+new URL(data.campus,document.baseURI).href+')')
 
-function menuOpen(v){$('nav').classList.toggle('open',v);$('#menu').setAttribute('aria-expanded',v);$('#menu').textContent=v?'×':'☰'}
+function menuOpen(v){$('nav').classList.toggle('open',v);$('#menu').setAttribute('aria-expanded',v);$('#menu').setAttribute('aria-label',v?'Close menu':'Open menu')}
 $('#menu').onclick=()=>menuOpen(!$('nav').classList.contains('open'))
 document.addEventListener('click',e=>{if(!e.target.closest('#menu'))menuOpen(false)})
 $('#footseal').src=data.logo;$('#footcrest').src=data.crest
@@ -33,10 +33,14 @@ if(linkedInURL){const a=document.createElement('a');a.href=linkedInURL;a.textCon
 $('#joinseal').src=data.logo
 const chapterTitle=document.title
 function pageChange(){
-menuOpen(false);;if(dialog.open)dialog.close();
+menuOpen(false);if(dialog.open)dialog.close();
 const joining=location.hash==='#join'
-document.title=joining?'Membership · CSI JCMCSIIT':chapterTitle
-if(joining){window.scrollTo(0,0);$('#join-title').focus({preventScroll:true})}
+const team=location.hash==='#team'
+if(team) $('.links a[href="#team"]').setAttribute('aria-current','page')
+else $('.links a[href="#team"]').removeAttribute('aria-current')
+document.title=team?'ExeCom 2026–27 · CSI JCMCSIIT':joining?'Membership · CSI JCMCSIIT':chapterTitle
+if(team){window.scrollTo(0,0);$('#team').focus({preventScroll:true})}
+else if(joining){window.scrollTo(0,0);$('#join-title').focus({preventScroll:true})}
 else if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}
 }
 window.addEventListener('hashchange',pageChange)
