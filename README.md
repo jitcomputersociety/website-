@@ -193,3 +193,11 @@ All published photographs, announcements and committee details should be approve
   CSI JCMCSIIT Student Chapter<br><br>
   © 2026 CSI JCMCSIIT. All Rights Reserved.
 </p>
+
+## Publishing and editing chapter content
+
+Keep the root `_headers` file alongside `index.html` when deploying Cloudflare static assets. A Worker that generates responses in code must set equivalent headers directly. Opening the HTML offline does not apply HTTP response headers.
+
+Treat `js/data.js` as trusted executable source. Only accept reviewed changes. Enter speaker information as a list of objects with plain-text name and role fields. Use relative image paths under assets and HTTPS links to Instagram for reels or LinkedIn for the chapter profile.
+
+The browser policy allows local scripts, styles, fonts and images. It disables framing, form submissions and script-initiated network connections. Check integration requirements before adding analytics, API requests or embedded media.

@@ -9,7 +9,10 @@ const data = {
       "reel": "https://www.instagram.com/reel/Dd-81Z5I8nL/",
       "description": "An introduction to the Computer Society of India, the student team and ways to get involved in the chapter.",
       "venue": "College Seminar Hall",
-      "speakers": "<dl><dt>Rajesh P</dt><dd>Vice Chairman, CSI Trivandrum Chapter</dd><dt>Basanth Kumar B S</dt><dd>Secretary, CSI Trivandrum Chapter</dd></dl>",
+      "speakers": [
+        {"name":"Rajesh P","role":"Vice Chairman, CSI Trivandrum Chapter"},
+        {"name":"Basanth Kumar B S","role":"Secretary, CSI Trivandrum Chapter"}
+      ],
       "time": "11:30 AM – 12:30 PM"
     },
     {
